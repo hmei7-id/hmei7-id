@@ -9,7 +9,7 @@
 ###
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hmei7-id&custom_title=hmei7.id%27s%20GitHub%20Stats&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api?username=hmei7-id&custom_title=hmei7.id&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
   <img src="https://github-readme-stats.vercel.app/api/top-langs?username=hmei7-id&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
 </div>
 
@@ -72,7 +72,7 @@
 
 <!-- GitHub stats -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=hmei7-id&custom_title=hmei7.id%27s%20GitHub%20Stats&show_icons=true&theme=dark&count_private=true" alt="hmei7-id GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api?username=hmei7-id&custom_title=hmei7.id&show_icons=true&theme=dark&count_private=true" alt="hmei7-id GitHub Stats" />
   &nbsp;&nbsp;
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=hmei7-id&theme=dark" alt="hmei7-id Streak" />
 </p>
